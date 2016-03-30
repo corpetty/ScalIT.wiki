@@ -1,0 +1,1 @@
+This section is devoted to teaching the user how to operate the ScalIT software suite from a high-level prospective.
