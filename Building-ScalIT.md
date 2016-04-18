@@ -1,13 +1,23 @@
 Once **ScalIT** has been cloned, one can compile quickly, assuming all software requirements are met.  First, the Makefile.setup file must be altered to reflect the required software installed.  The following parameters must be set appropriately:
 
-    - FC - Fortran compiler
-    - MPIFC - MPI wrapper for Fortran compiler
-    - AR - archiver
+- `FC` - Fortran compiler
+- `MPIFC` - MPI wrapper for Fortran compiler
+- `AR` - archiver
+
 If FC is set to gfortran, the following must also be set:
 
-    - LIBTYPE - type of linked libraries
-    - STATIC_LAPACK - location of the LAPACK library (if LIBTYPE=a)
-    - STATIC_BLAS - location of the BLAS library (if LIBTYPE=a)
+- `LIBTYPE` - type of linked libraries
+- `STATIC_LAPACK` - location of the LAPACK library (if LIBTYPE=a)
+- `STATIC_BLAS` - location of the BLAS library (if LIBTYPE=a)
+
+Once Makefile.setup has been configured, simply enter the following command to build:
+
+    make 
+
+The following make options can also be used:
+
+- `make clean` - for cleaning all but built executables 
+- `make pristine` - for cleaning all built files, including executables
 
 Currently, **ScalIT** has been built and tested on the following platforms:
 
